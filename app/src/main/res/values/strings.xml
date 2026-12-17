@@ -1,3 +1,11 @@
 <resources>
-    <string name="app_name">My Application</string>
+    <string name="app_name">SnapShift</string>
+    <string name="nav_command">Command</string>
+    <string name="nav_stabilizer">Stabilizer</string>
+    <string name="nav_network">Network</string>
+    <string name="nav_lab">Lab &amp; Tools</string>
+    <string name="nav_settings">Studio</string>
+    <string name="hud_notification_channel">Gaming HUD Telemetry</string>
+    <string name="hud_notification_title">SnapShift Gaming HUD Active</string>
+    <string name="hud_notification_text">Monitoring thermals, frame targets, and diagnostics</string>
 </resources>

@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "SnapShift",
+  "description": "Snapdragon-focused Android 12+ game launcher, thermal and 30-60 FPS stabilizer, network analyzer, and AI telemetry coach.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
